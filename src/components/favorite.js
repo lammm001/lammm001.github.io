@@ -83,7 +83,7 @@ function component(object) {
                     tpl.find('.torrent-install__title').text(Lang.translate('fav_sync_title'))
                     tpl.find('.torrent-install__descr').html(Lang.translate('fav_sync_text'))
                     tpl.find('.torrent-install__label').remove()
-                    tpl.find('.torrent-install__links').html('<div class="torrent-install__link"><div>' + Lang.translate('fav_sync_site') + '</div><div>cub.rip</div></div>')
+                    tpl.find('.torrent-install__links').html('<div class="torrent-install__link"><div>' + Lang.translate('fav_sync_site') + '</div><div>cub.best</div></div>')
                     tpl.find('.torrent-install__left img').attr('src', 'https://yumata.github.io/lampa/img/ili/bookmarks.png')
 
                     Modal.open({

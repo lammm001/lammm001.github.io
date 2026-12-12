@@ -20,7 +20,7 @@ function connect() {
     clearInterval(ping)
 
     try {
-        socket = new WebSocket('wss://cub.rip:8443')
+        socket = new WebSocket('wss://cub.best:8443')
     } catch (e) {
         console.log('Socket', 'not working')
 
